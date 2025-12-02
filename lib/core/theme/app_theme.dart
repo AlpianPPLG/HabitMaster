@@ -50,17 +50,18 @@ class AppTheme {
       ),
       
       // Card Theme
-      cardTheme: CardTheme(
-        color: AppColors.surface,
-        elevation: AppConstants.elevationMd,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppConstants.radiusLg),
-        ),
-        margin: const EdgeInsets.symmetric(
-          horizontal: AppConstants.spacingMd,
-          vertical: AppConstants.spacingSm,
-        ),
-      ),
+      // Card Theme
+      // cardTheme: CardTheme(
+      //   color: AppColors.surface,
+      //   elevation: AppConstants.elevationMd,
+      //   shape: RoundedRectangleBorder(
+      //     borderRadius: BorderRadius.circular(AppConstants.radiusLg),
+      //   ),
+      //   margin: const EdgeInsets.symmetric(
+      //     horizontal: AppConstants.spacingMd,
+      //     vertical: AppConstants.spacingSm,
+      //   ),
+      // ),
       
       // Elevated Button Theme
       elevatedButtonTheme: ElevatedButtonThemeData(
@@ -182,22 +183,23 @@ class AppTheme {
       ),
       
       // Dialog Theme
-      dialogTheme: DialogTheme(
-        backgroundColor: AppColors.surface,
-        elevation: AppConstants.elevationXl,
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppConstants.radiusLg),
-        ),
-        titleTextStyle: GoogleFonts.inter(
-          fontSize: AppConstants.fontLg,
-          fontWeight: FontWeight.bold,
-          color: AppColors.textPrimary,
-        ),
-        contentTextStyle: GoogleFonts.inter(
-          fontSize: AppConstants.fontMd,
-          color: AppColors.textSecondary,
-        ),
-      ),
+      // Dialog Theme
+      // dialogTheme: DialogTheme(
+      //   backgroundColor: AppColors.surface,
+      //   elevation: AppConstants.elevationXl,
+      //   shape: RoundedRectangleBorder(
+      //     borderRadius: BorderRadius.circular(AppConstants.radiusLg),
+      //   ),
+      //   titleTextStyle: GoogleFonts.inter(
+      //     fontSize: AppConstants.fontLg,
+      //     fontWeight: FontWeight.bold,
+      //     color: AppColors.textPrimary,
+      //   ),
+      //   contentTextStyle: GoogleFonts.inter(
+      //     fontSize: AppConstants.fontMd,
+      //     color: AppColors.textSecondary,
+      //   ),
+      // ),
       
       // Snackbar Theme
       snackBarTheme: SnackBarThemeData(

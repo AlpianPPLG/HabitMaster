@@ -2,6 +2,7 @@ import 'package:dartz/dartz.dart';
 import '../../../../core/error/failure.dart';
 import '../../../../core/util/streak_helper.dart';
 import '../../../../infra/database/daos/habit_dao.dart';
+import '../../../../infra/database/converters/type_converters.dart' as converters;
 import '../../domain/entities/habit_entity.dart';
 import '../../domain/entities/habit_log_entity.dart';
 import '../../domain/entities/streak_entity.dart';

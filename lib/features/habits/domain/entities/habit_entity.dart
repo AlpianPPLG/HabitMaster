@@ -1,5 +1,6 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
 import 'package:flutter/material.dart';
+import '../../../core/util/json_converters.dart';
 
 part 'habit_entity.freezed.dart';
 part 'habit_entity.g.dart';
@@ -29,13 +30,13 @@ class HabitEntity with _$HabitEntity {
     required String id,
     required String name,
     String? description,
-    required Color color,
+    @ColorConverter() required Color color,
     required String icon,
     required HabitFrequency frequency,
     required List<int> targetDays, // Weekday numbers 1-7 (Monday-Sunday)
     required int goalCount,
     required bool hasReminder,
-    TimeOfDay? reminderTime,
+    @TimeOfDayConverter() TimeOfDay? reminderTime,
     required DateTime createdAt,
     required DateTime updatedAt,
     required bool isArchived,
