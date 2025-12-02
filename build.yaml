@@ -5,3 +5,15 @@ targets:
         enabled: true
         options:
           store_date_time_values_as_text: true
+          sql:
+            dialect: sqlite
+            options:
+              version: "3.38"
+      freezed:
+        enabled: true
+      riverpod_generator:
+        enabled: true
+      source_gen:combining_builder:
+        options:
+          build_extensions:
+            '^lib/{{}}.dart': 'lib/{{}}.g.dart'

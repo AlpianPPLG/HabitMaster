@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:freezed_annotation/freezed_annotation.dart';
+import '../../../core/util/json_converters.dart';
 
 part 'task_entity.freezed.dart';
 part 'task_entity.g.dart';
@@ -42,7 +43,7 @@ class TaskEntity with _$TaskEntity {
     DateTime? dueDate,
     required bool isCompleted,
     DateTime? completedAt,
-    required Color color,
+    @ColorConverter() required Color color,
     required bool isRecurring,
     String? recurrencePattern,
     List<int>? recurrenceDays,

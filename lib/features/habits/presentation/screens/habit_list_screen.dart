@@ -5,9 +5,12 @@ import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_constants.dart';
 import '../../../../core/constants/app_strings.dart';
 import '../../../../core/error/failure.dart';
+import '../../../../core/theme/animations.dart';
+import '../../../../core/theme/empty_state.dart';
 import '../../domain/entities/habit_entity.dart';
 import '../providers/habit_providers.dart';
 import '../widgets/habit_card.dart';
+import 'habit_form_screen.dart';
 
 class HabitListScreen extends ConsumerWidget {
   const HabitListScreen({super.key});
@@ -53,33 +56,10 @@ class HabitListScreen extends ConsumerWidget {
             ),
             (habits) {
               if (habits.isEmpty) {
-                return Center(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Icon(
-                        Icons.track_changes,
-                        size: 64,
-                        color: AppColors.textTertiary,
-                      ),
-                      const SizedBox(height: 16),
-                      Text(
-                        AppStrings.noHabits,
-                        style: GoogleFonts.inter(
-                          fontSize: AppConstants.fontLg,
-                          color: AppColors.textSecondary,
-                        ),
-                      ),
-                      const SizedBox(height: 8),
-                      Text(
-                        AppStrings.getStarted,
-                        style: GoogleFonts.inter(
-                          fontSize: AppConstants.fontSm,
-                          color: AppColors.textTertiary,
-                        ),
-                      ),
-                    ],
-                  ),
+                return const EmptyState(
+                  message: AppStrings.noHabits,
+                  subMessage: AppStrings.getStarted,
+                  icon: Icons.track_changes,
                 );
               }
               
@@ -87,7 +67,10 @@ class HabitListScreen extends ConsumerWidget {
                 padding: const EdgeInsets.all(AppConstants.spacingMd),
                 itemCount: habits.length,
                 itemBuilder: (context, index) {
-                  return HabitCard(habit: habits[index]);
+                  return FadeInSlide(
+                    index: index,
+                    child: HabitCard(habit: habits[index]),
+                  );
                 },
               );
             },
@@ -96,7 +79,12 @@ class HabitListScreen extends ConsumerWidget {
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: () {
-          // Navigate to create habit
+          Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (context) => const HabitFormScreen(),
+            ),
+          );
         },
         child: const Icon(Icons.add),
       ),

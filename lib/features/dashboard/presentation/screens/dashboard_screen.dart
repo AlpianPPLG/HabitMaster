@@ -3,9 +3,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:google_fonts/google_fonts.dart';
 import '../../../../core/constants/app_colors.dart';
 import '../../../../core/constants/app_strings.dart';
-import '../../habits/presentation/screens/habit_list_screen.dart';
-import '../../tasks/presentation/screens/task_list_screen.dart';
-import '../../statistics/presentation/screens/statistics_screen.dart';
+import '../../../habits/presentation/screens/habit_list_screen.dart';
+import '../../../tasks/presentation/screens/task_list_screen.dart';
+import '../../../statistics/presentation/screens/statistics_screen.dart';
 
 class DashboardScreen extends ConsumerStatefulWidget {
   const DashboardScreen({super.key});

@@ -9,6 +9,7 @@ import '../../domain/usecases/habit_completion_usecases.dart';
 import '../providers/habit_providers.dart';
 
 import '../screens/habit_detail_screen.dart';
+import '../screens/habit_form_screen.dart';
 
 class HabitCard extends ConsumerWidget {
   final HabitEntity habit;

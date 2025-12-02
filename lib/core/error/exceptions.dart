@@ -19,7 +19,7 @@ class DatabaseException extends AppException {
 class ValidationException extends AppException {
   final Map<String, String>? errors;
   
-  ValidationException(super.message, {this.errors, super.stackTrace});
+  ValidationException(super.message, [this.errors, super.stackTrace]);
   
   @override
   String toString() {
@@ -35,11 +35,11 @@ class NotFoundException extends AppException {
   final String? entityId;
   
   NotFoundException(
-    super.message, {
+    super.message,
     this.entityType,
-    this.entityId,
+    this.entityId, [
     super.stackTrace,
-  });
+  ]);
   
   @override
   String toString() {
@@ -53,7 +53,7 @@ class NotFoundException extends AppException {
 class PermissionException extends AppException {
   final String? requiredPermission;
   
-  PermissionException(super.message, {this.requiredPermission, super.stackTrace});
+  PermissionException(super.message, [this.requiredPermission, super.stackTrace]);
   
   @override
   String toString() {
